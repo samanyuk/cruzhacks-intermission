@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 560">
+  <!-- The human cannonball: a slug in a crash helmet and goggles, fired out of a carnival cannon -->
+  <defs>
+    <path id="spark" d="M0 -12 Q0 0 12 0 Q0 0 0 12 Q0 0 -12 0 Q0 0 0 -12Z" fill="#F5B82E" stroke="#2A1A1F" stroke-width="2.5" stroke-linejoin="round"/>
+  </defs>
+
+  <use href="#spark" transform="translate(36 150)"/>
+  <use href="#spark" transform="translate(222 62) scale(0.8)"/>
+  <use href="#spark" transform="translate(214 214) scale(0.7)"/>
+  <use href="#spark" transform="translate(26 330) scale(0.6)"/>
+
+  <!-- flight path -->
+  <path d="M118 256 Q126 206 140 162" fill="none" stroke="#FFF4DD" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="1 13"/>
+
+  <!-- back wheel, carriage -->
+  <circle cx="110" cy="520" r="32" fill="#D9931A" stroke="#2A1A1F" stroke-width="5"/>
+  <path d="M14 526 L36 472 H124 L142 526 Z" fill="#F5B82E" stroke="#2A1A1F" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M34 500 H128" stroke="#D9931A" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- barrel, aimed almost straight up -->
+  <g transform="translate(70 470) rotate(-78)">
+    <path d="M0 -30 Q-22 0 0 30 L176 38 L176 -38 Z" fill="#D7263D" stroke="#2A1A1F" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M18 -18 L160 -26" stroke="#EF5A68" stroke-width="6" stroke-linecap="round"/>
+    <rect x="58" y="-34" width="14" height="68" rx="4" fill="#F5B82E" stroke="#2A1A1F" stroke-width="4"/>
+    <path d="M118 -14 L122 -4 L133 -4 L124 3 L128 14 L118 7 L108 14 L112 3 L103 -4 L114 -4 Z" fill="#F5B82E" stroke="#2A1A1F" stroke-width="3" stroke-linejoin="round" transform="rotate(78 118 0)"/>
+    <rect x="170" y="-46" width="26" height="92" rx="8" fill="#F5B82E" stroke="#2A1A1F" stroke-width="6"/>
+  </g>
+
+  <!-- front wheel -->
+  <circle cx="60" cy="520" r="38" fill="#F5B82E" stroke="#2A1A1F" stroke-width="6"/>
+  <path d="M60 486 V554 M26 520 H94 M36 496 L84 544 M84 496 L36 544" stroke="#2A1A1F" stroke-width="4"/>
+  <circle cx="60" cy="520" r="10" fill="#D7263D" stroke="#2A1A1F" stroke-width="4"/>
+
+  <!-- smoke puff at the muzzle -->
+  <g fill="#2A1A1F">
+    <circle cx="100" cy="276" r="18"/><circle cx="124" cy="266" r="20"/><circle cx="142" cy="282" r="16"/><circle cx="114" cy="294" r="17"/><circle cx="90" cy="292" r="14"/>
+  </g>
+  <g fill="#FFF4DD">
+    <circle cx="100" cy="276" r="14"/><circle cx="124" cy="266" r="16"/><circle cx="142" cy="282" r="12"/><circle cx="114" cy="294" r="13"/><circle cx="90" cy="292" r="10"/>
+  </g>
+
+  <!-- whoosh lines -->
+  <path d="M128 176 L124 198 M150 180 L147 204 M170 170 L167 192" stroke="#FFF4DD" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- the slug, mid-flight -->
+  <g transform="translate(149 98) rotate(12) scale(0.62) translate(-62 -90)">
+    <path d="M50 42 C44 24 30 20 20 34 M72 40 C80 22 96 18 106 32" stroke="#2A1A1F" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <path d="M50 42 C44 24 30 20 20 34 M72 40 C80 22 96 18 106 32" stroke="#F2CD4B" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <circle cx="20" cy="34" r="8" fill="#2A1A1F"/><circle cx="106" cy="32" r="8" fill="#2A1A1F"/>
+    <circle cx="20" cy="34" r="5" fill="#F7DC6F"/><circle cx="106" cy="32" r="5" fill="#F7DC6F"/>
+    <path d="M40 52 C40 32 80 28 82 52 C84 80 84 120 92 140 C96 152 104 158 112 160 L20 160 C8 160 -2 156 4 152 C16 146 34 140 38 120 C40 100 38 70 40 52 Z" fill="#F2CD4B"/>
+    <path d="M40 52 C38 70 40 100 38 120 C34 140 16 146 4 152 C-2 156 8 160 20 160 L54 160 C47 148 48 130 50 110 C52 90 48 66 53 45 C47 43 41 46 40 52 Z" fill="#D9B23A"/>
+    <path d="M40 52 C40 32 80 28 82 52 C84 80 84 120 92 140 C96 152 104 158 112 160 L20 160 C8 160 -2 156 4 152 C16 146 34 140 38 120 C40 100 38 70 40 52 Z" fill="none" stroke="#2A1A1F" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M37 54 C35 22 87 20 86 53 Q62 44 37 54 Z" fill="#D7263D" stroke="#2A1A1F" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M61 30 L63.5 36 L70 36 L65 40 L67 46 L61 42.5 L55 46 L57 40 L52 36 L58.5 36 Z" fill="#F5B82E" stroke="#2A1A1F" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M38 63 H88" stroke="#2A1A1F" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="55" cy="63" r="11" fill="#CFF3F7" stroke="#2A1A1F" stroke-width="4.5"/>
+    <circle cx="73" cy="62" r="11" fill="#CFF3F7" stroke="#2A1A1F" stroke-width="4.5"/>
+    <circle cx="56" cy="60" r="4" fill="#2A1A1F"/><circle cx="74" cy="59" r="4" fill="#2A1A1F"/>
+    <path d="M49 58 Q51 55 54 55 M67 57 Q69 54 72 54" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <path d="M53 81 Q63.5 101 74 81 Z" fill="#7A1020" stroke="#2A1A1F" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M57.5 89 Q63.5 85 69.5 89 Q66.5 95 63.5 95 Q60.5 95 57.5 89 Z" fill="#F28B82"/>
+    <ellipse cx="45" cy="79" rx="5" ry="3" fill="#F7A1A8"/><ellipse cx="83" cy="78" rx="5" ry="3" fill="#F7A1A8"/>
+  </g>
+</svg>

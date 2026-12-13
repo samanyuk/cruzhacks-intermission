@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 170">
+  <!-- Fairground silhouettes that sit on top of the footer -->
+  <g fill="#231E4D">
+    <path d="M100 160 V118 Q150 112 185 56 Q220 112 270 118 V160Z"/>
+    <path d="M185 56 V34 L203 40 L185 46Z"/>
+    <path d="M280 160 V132 Q310 128 335 92 Q360 128 390 132 V160Z"/>
+    <path d="M592 76 Q675 18 758 76Z"/>
+    <path d="M675 34 V12 L693 18 L675 24Z"/>
+    <rect x="600" y="76" width="150" height="8"/>
+    <rect x="590" y="140" width="170" height="20"/>
+    <rect x="613" y="104" width="16" height="9" rx="3"/>
+    <rect x="643" y="94" width="16" height="9" rx="3"/>
+    <rect x="673" y="108" width="16" height="9" rx="3"/>
+    <rect x="703" y="98" width="16" height="9" rx="3"/>
+    <rect x="733" y="104" width="16" height="9" rx="3"/>
+    <path d="M1150 160 V122 Q1190 116 1220 74 Q1250 116 1290 122 V160Z"/>
+    <rect x="1000" y="40" width="10" height="120"/>
+    <rect x="0" y="152" width="1440" height="18"/>
+  </g>
+  <path d="M621 84 V140 M651 84 V140 M681 84 V140 M711 84 V140 M741 84 V140" stroke="#231E4D" stroke-width="3"/>
+  <circle cx="1005" cy="32" r="22" fill="#F5B82E" opacity="0.2"/>
+  <circle cx="1005" cy="32" r="12" fill="#F5B82E"/>
+</svg>

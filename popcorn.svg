@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 440">
+  <!-- Our Mission illustration: a cartoon popcorn box with kernels popping out onto the floor -->
+  <defs>
+    <g id="kernel">
+      <g fill="#2A1A1F">
+        <circle cx="-10" cy="-4" r="15.5"/><circle cx="8" cy="-8" r="16.5"/><circle cx="-2" cy="-14" r="13.5"/>
+        <circle cx="11" cy="5" r="14.5"/><circle cx="-9" cy="8" r="13.5"/><circle cx="2" cy="6" r="14.5"/>
+      </g>
+      <g fill="#FFF6DC">
+        <circle cx="-10" cy="-4" r="11"/><circle cx="8" cy="-8" r="12"/><circle cx="-2" cy="-14" r="9"/>
+        <circle cx="11" cy="5" r="10"/><circle cx="-9" cy="8" r="9"/><circle cx="2" cy="6" r="10"/>
+      </g>
+      <path d="M-14 12 Q-6 18 2 15 Q10 17 16 9" fill="none" stroke="#EBCF8C" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-2 -3 Q1 -8 5 -5 M-9 5 Q-6 1 -3 4" fill="none" stroke="#2A1A1F" stroke-width="2.4" stroke-linecap="round"/>
+      <ellipse cx="8" cy="3" rx="4.5" ry="3.2" fill="#F5C94A"/>
+      <ellipse cx="-9" cy="-9" rx="4" ry="2.6" fill="#FFFFFF" transform="rotate(-35 -9 -9)"/>
+    </g>
+    <g id="sparkle">
+      <path d="M0 -14 Q0 0 14 0 Q0 0 0 14 Q0 0 -14 0 Q0 0 0 -14Z" fill="#F5B82E" stroke="#2A1A1F" stroke-width="3" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <use href="#sparkle" transform="translate(64 112)"/>
+  <use href="#sparkle" transform="translate(392 214) scale(0.75)"/>
+  <use href="#sparkle" transform="translate(70 268) scale(0.6)"/>
+
+  <!-- floor shadows -->
+  <ellipse cx="220" cy="410" rx="124" ry="11" fill="#2A1A1F" opacity="0.15"/>
+  <ellipse cx="80" cy="410" rx="26" ry="5" fill="#2A1A1F" opacity="0.13"/>
+  <ellipse cx="370" cy="412" rx="24" ry="5" fill="#2A1A1F" opacity="0.13"/>
+
+  <!-- popcorn heaped behind the rim -->
+  <path d="M114 196 C108 128 162 94 220 96 C280 94 334 128 326 196 Z" fill="#F3DDA6" stroke="#2A1A1F" stroke-width="5" stroke-linejoin="round"/>
+  <use href="#kernel" transform="translate(220 106) rotate(10) scale(1.1)"/>
+  <use href="#kernel" transform="translate(170 120) rotate(-30)"/>
+  <use href="#kernel" transform="translate(272 120) rotate(50)"/>
+  <use href="#kernel" transform="translate(140 154) rotate(20) scale(1.1)"/>
+  <use href="#kernel" transform="translate(194 142) rotate(-15) scale(1.15)"/>
+  <use href="#kernel" transform="translate(248 140) rotate(40) scale(1.1)"/>
+  <use href="#kernel" transform="translate(300 154) rotate(-30) scale(1.1)"/>
+  <use href="#kernel" transform="translate(168 170) rotate(0) scale(1.1)"/>
+  <use href="#kernel" transform="translate(222 166) rotate(25) scale(1.15)"/>
+  <use href="#kernel" transform="translate(274 172) rotate(-20) scale(1.1)"/>
+
+  <!-- box -->
+  <path d="M108 196 C112 260 124 340 140 396 Q142 404 152 404 L288 404 Q298 404 300 396 C316 340 328 260 332 196 Z" fill="#D7263D" stroke="#2A1A1F" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M128 218 C132 272 142 338 154 384" fill="none" stroke="#EF5A68" stroke-width="12" stroke-linecap="round"/>
+  <path d="M314 218 C310 272 300 338 288 384" fill="none" stroke="#A51830" stroke-width="12" stroke-linecap="round" opacity="0.8"/>
+  <rect x="100" y="178" width="240" height="32" rx="13" fill="#F5B82E" stroke="#2A1A1F" stroke-width="6"/>
+  <path d="M116 187 H200" stroke="#FFE08A" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- face -->
+  <ellipse cx="192" cy="282" rx="12" ry="16" fill="#2A1A1F"/>
+  <ellipse cx="248" cy="282" rx="12" ry="16" fill="#2A1A1F"/>
+  <circle cx="196" cy="275" r="5" fill="#FFFFFF"/><circle cx="188" cy="290" r="2.2" fill="#FFFFFF"/>
+  <circle cx="252" cy="275" r="5" fill="#FFFFFF"/><circle cx="244" cy="290" r="2.2" fill="#FFFFFF"/>
+  <ellipse cx="166" cy="312" rx="13" ry="8" fill="#F7A1A8" opacity="0.85"/>
+  <ellipse cx="274" cy="312" rx="13" ry="8" fill="#F7A1A8" opacity="0.85"/>
+  <path d="M196 312 Q220 346 244 312 Z" fill="#7A1020" stroke="#2A1A1F" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M208 328 Q220 322 232 328 Q228 336 220 336 Q212 336 208 328Z" fill="#F28B82"/>
+
+  <!-- popcorn spilling over the front of the rim -->
+  <use href="#kernel" transform="translate(136 184) rotate(-10)"/>
+  <use href="#kernel" transform="translate(188 180) rotate(35) scale(1.05)"/>
+  <use href="#kernel" transform="translate(250 182) rotate(-40)"/>
+  <use href="#kernel" transform="translate(304 186) rotate(15)"/>
+
+  <!-- one popping out -->
+  <path d="M324 128 L338 116 M314 112 L330 102 M334 144 L346 132" stroke="#2A1A1F" stroke-width="4.5" stroke-linecap="round"/>
+  <use href="#kernel" transform="translate(364 92) rotate(25) scale(0.9)"/>
+
+  <!-- kernels on the floor -->
+  <use href="#kernel" transform="translate(80 390) rotate(30) scale(0.95)"/>
+  <use href="#kernel" transform="translate(370 392) rotate(-50) scale(0.9)"/>
+</svg>

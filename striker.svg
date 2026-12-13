@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 440">
+  <!-- High striker: a banana slug rides the puck up to the bell -->
+  <defs>
+    <g id="slug">
+      <path d="M50 44 L42 8 M70 42 L77 6" stroke="#E4C441" stroke-width="9" stroke-linecap="round" fill="none"/>
+      <circle cx="42" cy="7" r="6.5" fill="#EFD66A"/><circle cx="77" cy="5" r="6.5" fill="#EFD66A"/>
+      <path d="M40 52 C40 32 80 28 82 52 C84 80 84 120 92 140 C96 152 104 158 112 160 L20 160 C8 160 -2 156 4 152 C16 146 34 140 38 120 C40 100 38 70 40 52 Z" fill="#E4C441"/>
+      <path d="M40 52 C38 70 40 100 38 120 C34 140 16 146 4 152 C-2 156 8 160 20 160 L54 160 C47 148 48 130 50 110 C52 90 48 66 53 45 C47 43 41 46 40 52 Z" fill="#C4A634"/>
+      <ellipse cx="70" cy="116" rx="5" ry="3.2" fill="#A68A27"/><ellipse cx="62" cy="138" rx="4" ry="2.6" fill="#A68A27"/><ellipse cx="26" cy="151" rx="4.5" ry="2.2" fill="#8F7720"/><ellipse cx="77" cy="96" rx="3" ry="2" fill="#A68A27"/>
+      <ellipse cx="56" cy="58" rx="3.6" ry="4.6" fill="#15122E"/><ellipse cx="70" cy="57" rx="3.6" ry="4.6" fill="#15122E"/>
+    </g>
+    <g id="partyhat">
+      <path d="M53 41 L61 6 L69 41Z" fill="#F5B82E"/><path d="M61 6 L69 41 L61 41Z" fill="#D9931A"/>
+      <circle cx="60" cy="20" r="2.4" fill="#C8202F"/><circle cx="58" cy="32" r="2.4" fill="#C8202F"/><circle cx="65" cy="30" r="2.2" fill="#C8202F"/>
+      <circle cx="61" cy="6" r="4.5" fill="#F7EBD0"/>
+    </g>
+    <g id="stars" fill="#F7EBD0">
+      <circle cx="70" cy="60" r="2" opacity="0.8"/><circle cx="190" cy="130" r="1.5" opacity="0.6"/><circle cx="330" cy="40" r="2.2" opacity="0.8"/><circle cx="470" cy="110" r="1.5" opacity="0.6"/><circle cx="600" cy="30" r="1.8" opacity="0.7"/><circle cx="860" cy="50" r="2" opacity="0.8"/><circle cx="980" cy="120" r="1.5" opacity="0.6"/><circle cx="1110" cy="40" r="2.2" opacity="0.8"/><circle cx="1250" cy="100" r="1.5" opacity="0.6"/><circle cx="1380" cy="60" r="2" opacity="0.8"/><circle cx="40" cy="200" r="1.5" opacity="0.6"/><circle cx="1410" cy="210" r="1.8" opacity="0.7"/>
+    </g>
+    <g id="lights">
+      <path d="M0 20 Q360 90 720 20 Q1080 90 1440 20" fill="none" stroke="#0F0C22" stroke-width="2.5"/>
+      <g fill="#F5B82E" opacity="0.22"><circle cx="60" cy="40" r="14"/><circle cx="300" cy="63" r="14"/><circle cx="540" cy="55" r="14"/><circle cx="780" cy="40" r="14"/><circle cx="1020" cy="63" r="14"/><circle cx="1260" cy="55" r="14"/></g>
+      <g fill="#F5B82E"><circle cx="60" cy="40" r="6.5"/><circle cx="300" cy="63" r="6.5"/><circle cx="540" cy="55" r="6.5"/><circle cx="780" cy="40" r="6.5"/><circle cx="1020" cy="63" r="6.5"/><circle cx="1260" cy="55" r="6.5"/></g>
+      <g fill="#FFF1C9"><circle cx="180" cy="55" r="6.5"/><circle cx="420" cy="63" r="6.5"/><circle cx="660" cy="40" r="6.5"/><circle cx="900" cy="55" r="6.5"/><circle cx="1140" cy="63" r="6.5"/><circle cx="1380" cy="40" r="6.5"/></g>
+    </g>
+  </defs>
+
+  <rect width="1440" height="440" fill="#15122E"/>
+  <use href="#stars"/>
+  <path d="M0 400 V330 Q60 320 100 260 Q140 320 200 330 V400Z M1240 400 V320 Q1300 310 1340 250 Q1380 310 1440 320 V400Z" fill="#1E1A40"/>
+  <circle cx="720" cy="54" r="84" fill="#F5B82E" opacity="0.14"/>
+  <use href="#lights"/>
+  <path d="M720 -4 V8 M664 14 L676 26 M776 14 L764 26 M638 58 H654 M786 58 H802" stroke="#F5B82E" stroke-width="5" stroke-linecap="round"/>
+  <rect x="696" y="84" width="48" height="300" fill="#F7EBD0"/>
+  <rect x="714" y="84" width="12" height="300" fill="#C8202F"/>
+  <rect x="696" y="84" width="24" height="300" fill="#000000" opacity="0.08"/>
+  <path d="M696 110 H708 M732 110 H744 M696 140 H708 M732 140 H744 M696 170 H708 M732 170 H744 M696 200 H708 M732 200 H744 M696 230 H708 M732 230 H744 M696 260 H708 M732 260 H744 M696 290 H708 M732 290 H744 M696 320 H708 M732 320 H744 M696 350 H708 M732 350 H744" stroke="#15122E" stroke-width="3"/>
+  <rect x="686" y="76" width="68" height="12" rx="4" fill="#D9931A"/>
+  <path d="M690 74 C690 40 700 26 720 26 C740 26 750 40 750 74 Z" fill="#F5B82E"/>
+  <path d="M720 26 C740 26 750 40 750 74 L720 74Z" fill="#D9931A"/>
+  <circle cx="720" cy="24" r="5" fill="#D9931A"/>
+  <path d="M690 272 V316 M720 268 V330 M750 272 V316" stroke="#F7EBD0" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <rect x="676" y="246" width="88" height="14" rx="7" fill="#C8202F"/>
+  <g transform="translate(659 86)"><use href="#slug"/></g>
+  <g>
+    <rect x="600" y="120" width="10" height="6" fill="#C8202F" transform="rotate(20 605 123)"/>
+    <rect x="640" y="180" width="8" height="5" fill="#F7EBD0" transform="rotate(-30 644 182)"/>
+    <rect x="820" y="110" width="10" height="6" fill="#3FA796" transform="rotate(40 825 113)"/>
+    <rect x="860" y="170" width="8" height="5" fill="#F5B82E" transform="rotate(-15 864 172)"/>
+    <rect x="560" y="220" width="9" height="5" fill="#F5B82E" transform="rotate(10 564 222)"/>
+    <rect x="900" y="230" width="9" height="5" fill="#C8202F" transform="rotate(-40 904 232)"/>
+    <rect x="520" y="90" width="8" height="5" fill="#3FA796" transform="rotate(30 524 92)"/>
+    <rect x="930" y="80" width="9" height="6" fill="#F7EBD0" transform="rotate(15 934 83)"/>
+  </g>
+  <rect y="400" width="1440" height="40" fill="#0F0C22"/>
+  <rect x="610" y="380" width="220" height="22" rx="4" fill="#C8202F"/>
+  <rect x="610" y="378" width="220" height="5" fill="#F5B82E"/>
+  <rect x="780" y="364" width="60" height="16" rx="4" fill="#F5B82E"/>
+  <path d="M560 400 L620 300" stroke="#8A5A3B" stroke-width="12" stroke-linecap="round"/>
+  <g transform="rotate(-30 624 291)"><rect x="590" y="272" width="68" height="38" rx="6" fill="#6E4630"/><rect x="600" y="272" width="8" height="38" fill="#F5B82E"/><rect x="640" y="272" width="8" height="38" fill="#F5B82E"/></g>
+  <g transform="translate(330 176) scale(1.4)"><use href="#slug"/><use href="#partyhat"/></g>
+  <g transform="translate(1090 224) scale(-1.1 1.1)"><use href="#slug"/></g>
+  <g transform="translate(1200 272) scale(-0.8 0.8)"><use href="#slug"/><use href="#partyhat"/></g>
+</svg>
