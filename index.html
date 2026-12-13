@@ -183,7 +183,7 @@ li.r.hot time{color:var(--gold)}
 .seal b{font:400 2.2rem Rye,serif;color:var(--paper);text-shadow:0 .2rem 0 var(--wine)}
 </style>
   <div class="sweep" id="sweep" aria-hidden="true"><div></div></div>
-  <div class="cur" id="cur" aria-hidden="true"><div class="d"></div><div class="d"></div><div class="seal"><img src="assets/logo.svg" alt=""><b>CruzHacks</b></div></div>
+  <div class="cur" id="cur" aria-hidden="true"><div class="d"></div><div class="d"></div><div class="seal"><img src="logo.svg" alt=""><b>CruzHacks</b></div></div>
 </div>
 
 <script>
@@ -234,7 +234,7 @@ const cells=(list)=>list.map(([b,s,i],j)=>`<div class="cell" style="--j:${j}"><b
 
 const sponsors=[["Opennote", "opennote"], ["Baskin Engineering", "baskin-engineering"], ["Viam", "viam"], ["IF Magic", "if-magic"], ["The 10 Colleges", "the-10-colleges"], ["QB3", "qb3"], ["CIED", "cied"], ["n8n", "n8n"], ["Unwrap", "unwrap"], ["South Swell Ventures", "south-swell-ventures"], ["DSAS", "dsas"], ["CITRIS", "citris"], ["NordProtect", "nordprotect"], ["Framer", "framer"], ["NordVPN", "nordvpn"], ["NordPass", "nordpass"], ["Saily", "saily"], ["Incogni", "incogni"], ["Nexos.ai", "nexos-ai"], ["PCBWay", "pcbway"], ["Robotis", "robotis"], ["Autodesk", "autodesk"], ["Startup Club", "startup-club"], ["CROSS", "cross"], ["CodePath", "codepath"], ["Mobbin", "mobbin"], ["Vercel", "vercel"], ["Balsamiq", "balsamiq"], ["EDAH", "edah"], ["OpenMV", "openmv"], ["Ike's", "ike-s"], ["GenAI", "genai"], ["1Password", "1password"], ["Espressif", "espressif"], ["DTSC", "dtsc"], ["Joby", "joby"], ["Machinations", "machinations"], ["Genomics Institute", "genomics-institute"], ["Interview Cake", "interview-cake"]];
 const half=Math.ceil(sponsors.length/2);
-const logoRow=(l,t,rev)=>`<div class="row${rev?' rev':''}" style="--t:${t}s">${[...l,...l].map(([n,f])=>`<div><img src="assets/sp/${esc(f)}.webp" alt="${esc(n)}"></div>`).join('')}</div>`;
+const logoRow=(l,t,rev)=>`<div class="row${rev?' rev':''}" style="--t:${t}s">${[...l,...l].map(([n,f])=>`<div><img src="${esc(f)}.webp" alt="${esc(n)}"></div>`).join('')}</div>`;
 
 // ---- Slides: one idea each. f(now) returns {kick,title,text,big,tiles,wall,art}. dur = seconds on screen ----
 const tile=(b,s,hot)=>`<div class="tile${hot?' hot':''}"><b>${esc(b)}</b>${s?`<span>${esc(s)}</span>`:''}</div>`;
@@ -279,7 +279,7 @@ for(let i=0;i<=28;i++){const x=i/28*100,y=20+Math.sin(i/28*Math.PI*7)**2*45;path
 L.innerHTML=`<svg viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="${path}" stroke="#2a1a1f" stroke-width="3" fill="none"/></svg>${dots}`;
 
 const draw=(s,now)=>{const v=s.f(now);let i=0;const a=(c='')=>`class="a ${c}" style="--i:${i++}"`;
- return `${s.scene?`<div class="scene"><img src="assets/${s.scene}" alt=""></div>`:''}<div class="wrap one center"><div class="lead">${v.art?`<img ${a('art')} src="assets/${v.art}" alt="">`:''}<span ${a('kick')}>${esc(v.kick)}</span><h2 ${a()}>${esc(v.title)}</h2>${v.big?`<div ${a('big')}>${esc(v.big)}</div>`:''}${v.text?`<p ${a()}>${esc(v.text)}</p>`:''}${v.tiles&&v.tiles.length?`<div class="tiles">${v.tiles.join('')}</div>`:''}${v.wall?`<div class="a" style="--i:${i++};width:100%">${v.wall}</div>`:''}</div></div>`};
+ return `${s.scene?`<div class="scene"><img src="${s.scene}" alt=""></div>`:''}<div class="wrap one center"><div class="lead">${v.art?`<img ${a('art')} src="${v.art}" alt="">`:''}<span ${a('kick')}>${esc(v.kick)}</span><h2 ${a()}>${esc(v.title)}</h2>${v.big?`<div ${a('big')}>${esc(v.big)}</div>`:''}${v.text?`<p ${a()}>${esc(v.text)}</p>`:''}${v.tiles&&v.tiles.length?`<div class="tiles">${v.tiles.join('')}</div>`:''}${v.wall?`<div class="a" style="--i:${i++};width:100%">${v.wall}</div>`:''}</div></div>`};
 track.innerHTML=slides.map((s,i)=>`<section class="slide" aria-roledescription="slide" aria-label="${i+1} of ${slides.length}"></section>`).join('');
 segs.innerHTML=slides.map(()=>'<span><i></i></span>').join('');
 const els=[...track.children],bars=[...segs.querySelectorAll('i')];
